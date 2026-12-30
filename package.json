@@ -1,0 +1,10 @@
+{
+  "name": "mama-bears-role-boutique",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Self-service Discord roles for Mama Bear's Server",
+  "main": "index.js",
+  "scripts": {"start":"node index.js","test":"node --test","check":"node --check index.js && node --check core.js"},
+  "engines": {"node": ">=22.12.0"},
+  "dependencies": {"discord.js":"^14.21.0","dotenv":"^16.6.1"}
+}
